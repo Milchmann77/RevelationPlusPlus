@@ -652,7 +652,7 @@ hash = "20e6bc5d0cfa56d1da15b701bc0d6710f01169929ad7eef1a2080ea31189b498"
 
 [[files]]
 file = "config/worldprimer.cfg"
-hash = "77c6b3868cde46dd403160c391da1f1138121989ac5afcc42f9a3a22a108393a"
+hash = "cc562983aa2e455f43604b2b16412c630a376495456b8bd7b5afce5729fbacdc"
 
 [[files]]
 file = "journeymap/config/5.7/journeymap.core.config"
@@ -1822,7 +1822,7 @@ metafile = true
 
 [[files]]
 file = "mods/openstreetcraft-1.0.0.jar"
-hash = "d7d95bd86337df52f36d421cd8671c87fdd9f579bb9bd95682d4b9c4fd588f29"
+hash = "efcf2c5c9eb60014086dbea431c366035616ed653723950415ae6dcd6a0ef5ee"
 
 [[files]]
 file = "mods/osog-city-cars.pw.toml"
@@ -2783,3 +2783,7 @@ hash = "d72279fffcbd9103f17deadd5ede50969654f271eb66e063d8d852f4993bfebc"
 [[files]]
 file = "servers.dat"
 hash = "66fdc869c99d2ad68005e62a02ea9e22abade61657fa01817ce724eaf352a62e"
+
+[[files]]
+file = "umwandlung-bericht.txt"
+hash = "ae5445b8c87355d8015f701920d05c394c4de42878c2e08d2db8611a7b308ffc"
