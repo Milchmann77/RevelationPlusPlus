@@ -1,12 +1,12 @@
 name = "Revelation++"
 author = "Milchmann77"
-version = "26w49d"
+version = "26w49e"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6f4432cccb7eff9425953e6ec7f809937d82bb8ec66402dfbab0e469cc976a28"
+hash = "a2e3ab7acc2b7fd5452b8487d30f772e108abba775599af41dcc811257f1f1f2"
 
 [versions]
 forge = "14.23.5.2855"

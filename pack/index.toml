@@ -14,7 +14,7 @@ hash = "22a9901114afdd40bc097a93507f666c214644ffb5ba3c20e85708e428599e50"
 
 [[files]]
 file = "config/CustomMainMenu/mainmenu.json"
-hash = "ef11206510d12a56779f6af4c14cd80ddd5a716fd184c2bd39d8da3b6de620f0"
+hash = "cd4428b52c82c7350406b5c33c4bca003b6ea3c90cb7cbd54c3dc62421bda6ca"
 
 [[files]]
 file = "config/Exoplanets/Core.cfg"
@@ -2783,7 +2783,3 @@ hash = "d72279fffcbd9103f17deadd5ede50969654f271eb66e063d8d852f4993bfebc"
 [[files]]
 file = "servers.dat"
 hash = "66fdc869c99d2ad68005e62a02ea9e22abade61657fa01817ce724eaf352a62e"
-
-[[files]]
-file = "umwandlung-bericht.txt"
-hash = "ae5445b8c87355d8015f701920d05c394c4de42878c2e08d2db8611a7b308ffc"
