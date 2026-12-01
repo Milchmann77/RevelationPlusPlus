@@ -1,0 +1,13 @@
+name = "TerraPlusPlus"
+filename = "terraplusplus-1.1.0.619-1.12.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f20dbb8a6f09d43d760fcb32079e6adad86e76a4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3566701
+project-id = 445646

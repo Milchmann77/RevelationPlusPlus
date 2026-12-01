@@ -22,7 +22,7 @@ hash = "b23e0d9d19fa7ece6fe726fcea255e4c41d851de2318c01611c31252b0913f02"
 
 [[files]]
 file = "config/ExtraPlanets.cfg"
-hash = "1c24a0502b10682a58db679270e612593f3ec00dbb0911ba6ef2235e31a1f6c8"
+hash = "1e15b765a8f3bdf344496b9f0cea82d4ac973c092a4d36b84392727675df81d2"
 
 [[files]]
 file = "config/Galacticraft/energy.cfg"
@@ -585,6 +585,10 @@ hash = "faf01de74d5cd3a7f6f48a44a60609c433b92d04e69f40508da96406639d85bb"
 [[files]]
 file = "config/mekanism.cfg"
 hash = "3d018d00ec806cc9a63c34e0082f2cc8639e336008b64a4d563d766d53940422"
+
+[[files]]
+file = "config/milchmannslittlefixes.cfg"
+hash = "8998bf326c36cca9c2aa0b7b85d826805eb2496e5e25bf9c6f0fc63d0744a087"
 
 [[files]]
 file = "config/modularmachinery/machinery/alloy_furnace.json"
@@ -1309,6 +1313,11 @@ hash = "430820ab4fc97024a7c5c188555c57e6fa22f33fe3d5f98d2a75254a0bd07633"
 metafile = true
 
 [[files]]
+file = "mods/cubicworldgen.pw.toml"
+hash = "081dedad2512b1944805d04e171c4062925066b7ab29dcb62a92847ed6d34826"
+metafile = true
+
+[[files]]
 file = "mods/cucumber.pw.toml"
 hash = "ffecbfb48490b9b6b713077e8e2cf89a5a3335cc5d5240ed5e260e962e3eedee"
 metafile = true
@@ -1818,6 +1827,11 @@ hash = "c99d580a36c994962af99450073ccfc5dc95669e9151cfe6fbfebcb73d4c2663"
 metafile = true
 
 [[files]]
+file = "mods/malisiscore.pw.toml"
+hash = "30c772d502232b689f11c6cb4740238a4db1e656a21291c307a08f346ca1bd6c"
+metafile = true
+
+[[files]]
 file = "mods/mantle.pw.toml"
 hash = "3b5ef81c27805786f2b7e53d12bbb5a7a9ec8eacf8c005dd3f657f731480796a"
 metafile = true
@@ -1858,8 +1872,8 @@ hash = "c2c9d866c1bc629a6b126b9ea138c9ebf1dd18afc9ce7297740ddcd7866ac7b1"
 metafile = true
 
 [[files]]
-file = "mods/milifi-26w46.jar"
-hash = "5e126cc40d930cd7589a017dc00cb341e574daad777b791b9bec933a07f1576b"
+file = "mods/milifi-26w49.jar"
+hash = "f5056cfb9dcc1999d7df530fa048c19c73d5ef635a7999b2d1c5ff3f96000a6a"
 
 [[files]]
 file = "mods/minecraft-transit-railway.pw.toml"
@@ -1878,7 +1892,7 @@ metafile = true
 
 [[files]]
 file = "mods/mixin-booter.pw.toml"
-hash = "ad355300f200ceabaa960dcef945cdf94195f8944dbe42ada2db41e153f209dc"
+hash = "582930fafbde3c07ba9103cc3fb3f3064da0043b5930caa89ed693098e65dc00"
 metafile = true
 
 [[files]]
@@ -2057,9 +2071,18 @@ hash = "31b0eeaa505a78ffa12ba1c18a1e745e79c5b341815601823ee997e49b3cade0"
 metafile = true
 
 [[files]]
+file = "mods/opencubicchunks.pw.toml"
+hash = "feb402e12844fd005e37d54f17174b7e6f9f04b970db88ef90cc205a0129f0dd"
+metafile = true
+
+[[files]]
 file = "mods/openmodslib.pw.toml"
 hash = "c9b95c504f693a9f7e7b1a91ae7181a882fb79bab07304c216a1b18d3424b8c2"
 metafile = true
+
+[[files]]
+file = "mods/openstreetcraft-1.0.0.jar"
+hash = "d7d95bd86337df52f36d421cd8671c87fdd9f579bb9bd95682d4b9c4fd588f29"
 
 [[files]]
 file = "mods/osog-city-cars.pw.toml"
@@ -2277,7 +2300,7 @@ metafile = true
 
 [[files]]
 file = "mods/reid.pw.toml"
-hash = "061a33ed9a652a6b57bdd1c0a20f06a1578caa29628ee4c25e81d25defa4f199"
+hash = "eed0de6ae84f0658996977aa1d83559a159d8cc472825c427f8acde245c9bf3e"
 metafile = true
 
 [[files]]
@@ -2471,6 +2494,16 @@ hash = "4021df31f9c7d3c3af31695df69eb2d8ae18f735cd9b0fd0631662fa9e6d8877"
 metafile = true
 
 [[files]]
+file = "mods/terraplusplus.pw.toml"
+hash = "68317b3151c58f2e4bd8c44488d6480ffee16b3ac0ebc9d9cc304a4697f61fb7"
+metafile = true
+
+[[files]]
+file = "mods/terrarium.pw.toml"
+hash = "1d901992082df8156353037e2e4e95920d202fc9d21273d3133c8e819b500ebc"
+metafile = true
+
+[[files]]
 file = "mods/tesla-core-lib.pw.toml"
 hash = "a59ce34f44040f07fdd4cd7df09113ef13790166abe529ab5556322da7bd6363"
 metafile = true
@@ -2634,6 +2667,10 @@ metafile = true
 file = "mods/trin-part-pack.pw.toml"
 hash = "c89f7d19f7a88e1ed1b967cb0ea26f9c4de9aa4497d0bbb7650641dbd036283c"
 metafile = true
+
+[[files]]
+file = "mods/tsitl-26w49.jar"
+hash = "3560c79c3f7f1b33bae82fd4924ca2996babf510cc921d9e438c30274baa9434"
 
 [[files]]
 file = "mods/turbos-random-vehicles-pack.pw.toml"
@@ -3006,3 +3043,7 @@ hash = "d72279fffcbd9103f17deadd5ede50969654f271eb66e063d8d852f4993bfebc"
 [[files]]
 file = "servers.dat"
 hash = "66fdc869c99d2ad68005e62a02ea9e22abade61657fa01817ce724eaf352a62e"
+
+[[files]]
+file = "umwandlung-bericht.txt"
+hash = "ae5445b8c87355d8015f701920d05c394c4de42878c2e08d2db8611a7b308ffc"

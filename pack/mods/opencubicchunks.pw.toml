@@ -1,0 +1,13 @@
+name = "CubicChunks"
+filename = "CubicChunks-1.12.2-0.0.1301.0-SNAPSHOT-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "39045bec72ea7400b91d81c0a14f3d8a685b266d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9027901
+project-id = 292243

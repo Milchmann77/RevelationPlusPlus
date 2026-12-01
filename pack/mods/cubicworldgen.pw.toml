@@ -1,0 +1,13 @@
+name = "CubicWorldGen"
+filename = "CubicWorldGen-1.12.2-0.0.152.0-SNAPSHOT-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d15754227293417473ca5f365e1103418c98a5d4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3546646
+project-id = 304171

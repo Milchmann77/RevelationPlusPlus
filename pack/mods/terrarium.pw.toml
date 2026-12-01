@@ -1,0 +1,13 @@
+name = "Terrarium"
+filename = "terrarium-1.1.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "979fe10e30c86a93ceaf60ccaf8ce34e2ade220c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7662387
+project-id = 310941
