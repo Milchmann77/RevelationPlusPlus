@@ -1,13 +1,8 @@
-name = "[MTS/IV] immersive Poker's Garage"
+name = "mts-iv-immersive-pokers-garage"
 filename = "immersive_Pokers_Garage_1.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "94920046d2ac066e4134e1b4e7dbbefe786fc60f"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 3190341
-project-id = 425922
+url = "https://mediafilez.forgecdn.net/files/3190/341/immersive_Pokers_Garage_1.1.jar"
+hash-format = "sha256"
+hash = "4a76f7f10434b12591c2da28c38ea6361c3f3c6f8110613bf6d26a0ec88c3c96"

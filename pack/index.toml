@@ -1997,7 +1997,7 @@ metafile = true
 
 [[files]]
 file = "mods/mts-iv-immersive-pokers-garage.pw.toml"
-hash = "599ce218520d09de9455832f9043f9fd61f7019a938580dcd92259b9be521a16"
+hash = "ebf3e4711dcdc6f3a6a2fbc094ca59905bfcb62f46ded12e7934e9bad017f9d3"
 metafile = true
 
 [[files]]
@@ -3043,3 +3043,7 @@ hash = "d72279fffcbd9103f17deadd5ede50969654f271eb66e063d8d852f4993bfebc"
 [[files]]
 file = "servers.dat"
 hash = "66fdc869c99d2ad68005e62a02ea9e22abade61657fa01817ce724eaf352a62e"
+
+[[files]]
+file = "umwandlung-bericht.txt"
+hash = "ae5445b8c87355d8015f701920d05c394c4de42878c2e08d2db8611a7b308ffc"
