@@ -250,6 +250,7 @@
                   "variant":"amethyst"
                }
             },
+			"material": "minecraft:endstone",
             "cluster-count":16,
             "min-height":0,
             "max-height":256,

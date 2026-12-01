@@ -134,283 +134,23 @@ hash = "f68980d09e7727dad246aff7b3bdbadb3ad349eb958337b43eb31310586204ce"
 
 [[files]]
 file = "config/cofh/world/04_missing_ores.json"
-hash = "48ace2c00246258847cc136571f433e2feeba1c7173b16bd581c1b795aabcd4e"
+hash = "3e86a6b616fc4aca66990cdd6d4275f9572b6e940392ce49fe063b1a2622a502"
 
 [[files]]
 file = "config/cofh/world/config.cfg"
-hash = "77677c458adca8a90714d458e8a97d06c129454dcb200be0a3a41a47d1db65c3"
-
-[[files]]
-file = "config/cofh/world/end_1000_netherendingores_end_emerald_ore.json"
-hash = "7a135ab1028af67e5ee040f88c7cc1e3dc9dee0f7d59caead60f52a2c3374674"
-
-[[files]]
-file = "config/cofh/world/end_1010_netherendingores_end_diamond_ore.json"
-hash = "e7766acadec67280ffd5911dc837d9f46ee77c5ab963f23872978a8e2f726539"
-
-[[files]]
-file = "config/cofh/world/end_1020_netherendingores_end_lapis_ore.json"
-hash = "5ddade54a27ab4fde1b913c1fc2770c00d12946842088a518ec55ea0c2f55c1a"
-
-[[files]]
-file = "config/cofh/world/end_1030_netherendingores_end_gold_ore.json"
-hash = "ad2b4f725322e44889a00dc96bf13c9f7ef9e05e31e1cf79f22a0be5a097ce0c"
-
-[[files]]
-file = "config/cofh/world/end_1040_netherendingores_end_redstone_ore.json"
-hash = "066b5bf28ea8fa4c0009130951f4ffe6c568de448ef8ccba5f4194af6785911c"
-
-[[files]]
-file = "config/cofh/world/end_1050_netherendingores_end_iron_ore.json"
-hash = "73a32d157297324df16ea834721f191af0b66f16309b6b378e962f14bb0a70a7"
-
-[[files]]
-file = "config/cofh/world/end_1060_netherendingores_end_coal_ore.json"
-hash = "c7ce32fffe0c2f956b57bdef92aec5f60015ce6e3d435544c6927344f09a1ddf"
-
-[[files]]
-file = "config/cofh/world/end_1100_netherendingores_end_iridium_ore.json"
-hash = "6d8a1c6ef8b6e26e1ab5d0523a717c64713f31d783da4cbfbc0b5ae1206c8668"
-
-[[files]]
-file = "config/cofh/world/end_1110_netherendingores_end_platinum_ore.json"
-hash = "7214a2a12adb0d50ce03a624145cff96365cdc130635cae7c24e1eda8f813daa"
-
-[[files]]
-file = "config/cofh/world/end_1120_netherendingores_end_zanite_ore.json"
-hash = "190f43819a6844f2e883e2e75f7396f70560bfdd452e270b9e9b0c3db8f6aa74"
-
-[[files]]
-file = "config/cofh/world/end_1130_netherendingores_end_dilithium_ore.json"
-hash = "7372f3c6dd2473072eadc45088d54e1b6bcc7ab9ad21449a338d5612135e836f"
-
-[[files]]
-file = "config/cofh/world/end_1140_netherendingores_end_gravitite_ore.json"
-hash = "704fa1d68a2442372db1df4f9caab4bc8b5f7c99348bde5bbf803493f56ee738"
-
-[[files]]
-file = "config/cofh/world/end_1150_netherendingores_end_icestone_ore.json"
-hash = "ef632c20c1840a7f89edde9aace11c7565e59afbe65f511c1427b030297f2b4b"
-
-[[files]]
-file = "config/cofh/world/end_1160_netherendingores_end_mithril_ore.json"
-hash = "f5df8d3400659b94ee7ae2c1aa746eba754fab4f5eeb81629d8feb3e8321d186"
-
-[[files]]
-file = "config/cofh/world/end_1170_netherendingores_end_uranium_ore.json"
-hash = "4b484f7fb3af305e4788ee26bbb9dbb3d47fbf4c079e8391849b422c41087424"
-
-[[files]]
-file = "config/cofh/world/end_1180_netherendingores_end_yellorite_ore.json"
-hash = "e1ea8067b3c487d9cfe8e624d74c919212d28925aaaccb4b9a1869a1e4389416"
-
-[[files]]
-file = "config/cofh/world/end_1190_netherendingores_end_ambrosium_ore.json"
-hash = "7351bc10626d1da6b3abce980480be04ae74fbb15ca77c69afd79b5a4157ff33"
-
-[[files]]
-file = "config/cofh/world/end_1200_netherendingores_end_arkenium_ore.json"
-hash = "60abb91ed02aad6513cc600c33bcc8fa1d48f31f980e6299f3e02de49d972c34"
-
-[[files]]
-file = "config/cofh/world/end_1210_netherendingores_end_zinc_ore.json"
-hash = "24ae17f61cccaf08a620160e4021fcaa4d6482b154639e3b86a2079f6114c1df"
-
-[[files]]
-file = "config/cofh/world/end_1220_netherendingores_end_ardite_ore.json"
-hash = "7468317a67dfd1f6386025ff251242ac9c496a4b82224a3f27c47dc17f487ed3"
-
-[[files]]
-file = "config/cofh/world/end_1230_netherendingores_end_cobalt_ore.json"
-hash = "8a9b9bf5c442ae5986a6b208b2f95a2cda9175f86a61f9f982e5562c5100ef7b"
-
-[[files]]
-file = "config/cofh/world/end_1240_netherendingores_end_aluminum_ore.json"
-hash = "2614c0b6ecb57085be6a317f6bd2b0e570a1ff8113a74a1c1414534e3102cc6e"
-
-[[files]]
-file = "config/cofh/world/end_1250_netherendingores_end_peridot_ore.json"
-hash = "7bb39eede84f3b3b07e67a3c5af9b2d821bf37d81f74a0325488a10ef7b0a2bd"
-
-[[files]]
-file = "config/cofh/world/end_1260_netherendingores_end_ruby_ore.json"
-hash = "51ebb3a92e676f61b4fa446cbdd06bb62bdd4088e8f312ca84e012ede599a001"
-
-[[files]]
-file = "config/cofh/world/end_1270_netherendingores_end_sapphire_ore.json"
-hash = "55d036eaa53f6497bd65cbb11cb967235b5cafe36d26b51621ad41e678c9f8ed"
-
-[[files]]
-file = "config/cofh/world/end_1280_netherendingores_end_certus_quartz_ore.json"
-hash = "9e48dd4ad88110f1b64e1a2e8cd873883edb3f3b7f1e076435167f6af4b8992d"
-
-[[files]]
-file = "config/cofh/world/end_1290_netherendingores_end_tritanium_ore.json"
-hash = "55b34c6ebfbf1c05b64de5372ca50ca31c19b3c002e7572ab59873c3abb4ee28"
-
-[[files]]
-file = "config/cofh/world/end_1300_netherendingores_end_nickel_ore.json"
-hash = "767b2290abc6fe22cf2f3f1e4ce72a63d666492386c8622b28b8f9bf174e7144"
-
-[[files]]
-file = "config/cofh/world/end_1310_netherendingores_end_silver_ore.json"
-hash = "97d90a0179e7155019db0caa0694720d7cf576db2ba72294f194207a31331583"
-
-[[files]]
-file = "config/cofh/world/end_1320_netherendingores_end_electrotine_ore.json"
-hash = "f6fb422a46526afadc841a86e37f843f43c3bab2debbc5a11a90b60e98c04c40"
-
-[[files]]
-file = "config/cofh/world/end_1330_netherendingores_end_lead_ore.json"
-hash = "e0da0459e11d2656195aa08a3bf154ea95dc139954e21bbbaffe14730b5b385b"
-
-[[files]]
-file = "config/cofh/world/end_1340_netherendingores_end_osmium_ore.json"
-hash = "7c2d9f50909a5c2c43aaa042688117709ea02832a15d30330a08409197a2ede9"
-
-[[files]]
-file = "config/cofh/world/end_1350_netherendingores_end_copper_ore.json"
-hash = "6b326e2adfa66b482938b39ebd34c4dedbe9fde76e898cee7bf297aca575da63"
-
-[[files]]
-file = "config/cofh/world/end_1360_netherendingores_end_tin_ore.json"
-hash = "17ae982737c5427e4061df32142988ae88a563df7c5620b295462df265743b92"
-
-[[files]]
-file = "config/cofh/world/end_1370_netherendingores_end_quartz_ore.json"
-hash = "47764f86d2a2d87bc8eecc77ecd80ea6223bfd022844e8bdf4bea98fd4d7761f"
+hash = "52cb3fc0a5a90b5bcd279ce982aa132da4c80bd2a70ce0aeb795fbe3541b34a2"
 
 [[files]]
 file = "config/cofh/world/end_1900_netherendingores_end_endermite_block.json"
 hash = "be726950a66ffff42fdbc80ea4e2e12c78eafd745b791e7b78d094e3fae92a32"
 
 [[files]]
-file = "config/cofh/world/nether_1000_netherendingores_nether_emerald_ore.json"
-hash = "1fa02e983cebe243f0d88f0c89dba32d7f1d95cb56b466dcec9e003c8af342fa"
+file = "config/cofh/world/milifi_elements.json"
+hash = "6e39ae337aea1297c8e4e2bb975fb5d84f36f75ddfc65e6fe86f7cecdfa64ede"
 
 [[files]]
-file = "config/cofh/world/nether_1010_netherendingores_nether_diamond_ore.json"
-hash = "7b280cc4195f7be61573b1436275d819813481bfbd30cf44e21eced86f0a210b"
-
-[[files]]
-file = "config/cofh/world/nether_1020_netherendingores_nether_lapis_ore.json"
-hash = "b8e8facd1578f75f80ea9d96b9b40709067f254149dd784579a04eb69a724759"
-
-[[files]]
-file = "config/cofh/world/nether_1030_netherendingores_nether_gold_ore.json"
-hash = "64fbf549d98bf9bb89ac7036a56b1b5a34f8e448f30968d20b0dc7c0776b9c14"
-
-[[files]]
-file = "config/cofh/world/nether_1040_netherendingores_nether_redstone_ore.json"
-hash = "172495ea696fade6b356dd3c27ea1b1c7ec63a0397db70f25d84326f4cb6df86"
-
-[[files]]
-file = "config/cofh/world/nether_1050_netherendingores_nether_iron_ore.json"
-hash = "3562a44f6d2cf672492a3b0c35febb0d5a380e6bdc820a102a0480801a086660"
-
-[[files]]
-file = "config/cofh/world/nether_1060_netherendingores_nether_coal_ore.json"
-hash = "c93e8252d77c38d9a0bdd2f049b90d4f92d6c97efff601f85fd7e417ffeeec60"
-
-[[files]]
-file = "config/cofh/world/nether_1100_netherendingores_nether_iridium_ore.json"
-hash = "16ae608e03f679980046b0b4cb6daa8a8dfedbabb8ecec9a54bf7fa972663998"
-
-[[files]]
-file = "config/cofh/world/nether_1110_netherendingores_nether_platinum_ore.json"
-hash = "897012c4d628845279fc58508b25d05d7ba330f22a0ee56aaa16b005e5c67179"
-
-[[files]]
-file = "config/cofh/world/nether_1120_netherendingores_nether_zanite_ore.json"
-hash = "11f11045511679dc05d596c561b4c0fe36a8874111c8396160ef623b13f2fe87"
-
-[[files]]
-file = "config/cofh/world/nether_1130_netherendingores_nether_dilithium_ore.json"
-hash = "fbde7e3e2e7b260d757b3c6ea5039d06004a6e11c6616ea3d3e3e1afc14ac6c7"
-
-[[files]]
-file = "config/cofh/world/nether_1140_netherendingores_nether_uranium_ore.json"
-hash = "37397e99bb1f153194cea8730eaeb48ae95064303960b57cef1bf2a2ac84bba1"
-
-[[files]]
-file = "config/cofh/world/nether_1150_netherendingores_nether_yellorite_ore.json"
-hash = "905f3e55d2e9e042cfe86e08ec6b7e001bb976a4157d75c1858c98cce9b11f61"
-
-[[files]]
-file = "config/cofh/world/nether_1160_netherendingores_nether_gravitite_ore.json"
-hash = "139a7bd75dee657612e7d7706e5fe26b33c2648096c04b6d27b7500ee5019ef9"
-
-[[files]]
-file = "config/cofh/world/nether_1170_netherendingores_nether_icestone_ore.json"
-hash = "d086983905b96967b21a4a3b8937fa47df36b6019efed2db607a8ca22c8ea61a"
-
-[[files]]
-file = "config/cofh/world/nether_1180_netherendingores_nether_mithril_ore.json"
-hash = "bc39cb5d67d1b8f378ba5fbe5dedf4002bc7c3470b0bc3e8e2b088269516a8f9"
-
-[[files]]
-file = "config/cofh/world/nether_1190_netherendingores_nether_ambrosium_ore.json"
-hash = "a0dc7e9a16bee622bebbce50cf945863d983076b345316578144723a1eb29a7b"
-
-[[files]]
-file = "config/cofh/world/nether_1200_netherendingores_nether_arkenium_ore.json"
-hash = "29b83ff7d9127e111ab483b2ebf5ed4fde94cc18624b132bd21f67ba7e12f2e2"
-
-[[files]]
-file = "config/cofh/world/nether_1210_netherendingores_nether_zinc_ore.json"
-hash = "24fc7701161c3b6286e3a516b200f05212d308f1d385932aebf93a05bbadf7c8"
-
-[[files]]
-file = "config/cofh/world/nether_1220_netherendingores_nether_aluminum_ore.json"
-hash = "602bb303c7876201152fc20c44f9c4975627680b05153bb3d16770322996fd35"
-
-[[files]]
-file = "config/cofh/world/nether_1230_netherendingores_nether_peridot_ore.json"
-hash = "370db1955f7d7b663f716a8139ad25075ac0c1538e379fd17d75c8882f006109"
-
-[[files]]
-file = "config/cofh/world/nether_1240_netherendingores_nether_ruby_ore.json"
-hash = "7f848e177d4ed615f762af836f83b14edc845948ba465a439fbebbefbac4100d"
-
-[[files]]
-file = "config/cofh/world/nether_1250_netherendingores_nether_sapphire_ore.json"
-hash = "c3cb45882c229ccc121f8c7928c39b14d08112d5e6451107a696304947448fb7"
-
-[[files]]
-file = "config/cofh/world/nether_1260_netherendingores_nether_certus_quartz_ore.json"
-hash = "513c38674bf9402b2f84a358ab8c7ddeda7ae10f2a02bf42dbffbcb19481d00d"
-
-[[files]]
-file = "config/cofh/world/nether_1270_netherendingores_nether_tritanium_ore.json"
-hash = "617ad31327525179fe16c78c69efbad04d12c9e33e75ba6e4f9ca1377f3c25ea"
-
-[[files]]
-file = "config/cofh/world/nether_1280_netherendingores_nether_nickel_ore.json"
-hash = "7f9607c2415c8e378ddad9cf43a32989c688ced1f7e2055e472aa729adacb2f1"
-
-[[files]]
-file = "config/cofh/world/nether_1290_netherendingores_nether_silver_ore.json"
-hash = "d2908884d764fcbe44470fc868fd33fce1be5d9809abe4bc0cf36d6824898be4"
-
-[[files]]
-file = "config/cofh/world/nether_1300_netherendingores_nether_electrotine_ore.json"
-hash = "91bf14a0b221664bdb46fce54b45a2fc134b203e941bfbd0018d6179f03eb79c"
-
-[[files]]
-file = "config/cofh/world/nether_1310_netherendingores_nether_lead_ore.json"
-hash = "6666734fb35cb82c54e15b94dc9d25650fcd6445566672dfd711a14fa3c6ebb5"
-
-[[files]]
-file = "config/cofh/world/nether_1320_netherendingores_nether_osmium_ore.json"
-hash = "fe58b175998b9762108a8ff8c87c061c7112d966c71172c4533b31a2bb062168"
-
-[[files]]
-file = "config/cofh/world/nether_1330_netherendingores_nether_copper_ore.json"
-hash = "1123500cfc05fc0a734a38d3cc5983a832b6943403973e7fb15317a6dbc340a3"
-
-[[files]]
-file = "config/cofh/world/nether_1340_netherendingores_nether_tin_ore.json"
-hash = "e38ac1a8ebdf3653ad825072ba9842a3b7dd6811eda8160d79950491ff153ada"
+file = "config/cofh/world/milifi_erze.json"
+hash = "9f9dbad7e99b0aaad2578a866026f79298a86f9350f459b1adc679236bdc1893"
 
 [[files]]
 file = "config/cofh/world/nether_1900_netherendingores_nether_netherfish_block.json"
@@ -3043,3 +2783,7 @@ hash = "d72279fffcbd9103f17deadd5ede50969654f271eb66e063d8d852f4993bfebc"
 [[files]]
 file = "servers.dat"
 hash = "66fdc869c99d2ad68005e62a02ea9e22abade61657fa01817ce724eaf352a62e"
+
+[[files]]
+file = "umwandlung-bericht.txt"
+hash = "ae5445b8c87355d8015f701920d05c394c4de42878c2e08d2db8611a7b308ffc"

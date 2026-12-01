@@ -1,0 +1,5486 @@
+// Gleiche Erze verschiedener Mods gleich oft - von milifi bei jedem Start aus
+// config/milifi-erze.csv neu geschrieben, siehe OreBalance. In Cubic-Chunks-Welten kommen diese
+// Bloecke dort nur noch aus dieser Datei ("tsitl-exclusive", TSITL). Wer die Datei selbst
+// pflegen will: "milifi-auto" auf false setzen.
+// Erzuebernahme: In den Dimensionen unter "tsitl-ore-dimensions" entstehen Erze nur aus dieser Datei.
+{
+	"milifi-auto": true,
+	"tsitl-exclusive": true,
+	"tsitl-ore-dimensions": [0, -1, 1, 7, -6, -12, 111, -11325],
+	"dependencies": "milifi",
+	"populate": {
+		"milifi_erz_element_au_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "minecraft:gold_ore"},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124039,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_au_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal_poor", "properties": {"variant": "gold"}},
+				"material": "minecraft:stone",
+				"cluster-size": 17
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124039,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_fe_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "minecraft:iron_ore"},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 47,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_fe_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal_poor", "properties": {"variant": "iron"}},
+				"material": "minecraft:stone",
+				"cluster-size": 24
+			},
+			"cluster-count": 47,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_lapis_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "minecraft:lapis_ore"},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_lapis_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore", "properties": {"variant": "dark_lapis"}},
+				"material": {"name": "railcraft:generic", "properties": {"variant": "stone_abyssal"}},
+				"cluster-size": 4
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_diamond_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "minecraft:diamond_ore"},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 4,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_diamond_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore", "properties": {"variant": "dark_diamond"}},
+				"material": {"name": "railcraft:generic", "properties": {"variant": "stone_abyssal"}},
+				"cluster-size": 4
+			},
+			"cluster-count": 4,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_emerald_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "minecraft:emerald_ore"},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 11,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_emerald_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore", "properties": {"variant": "dark_emerald"}},
+				"material": {"name": "railcraft:generic", "properties": {"variant": "stone_abyssal"}},
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 11,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_certusquartz_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "appliedenergistics2:quartz_ore"},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 11,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_certusquartz_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "appliedenergistics2:charged_quartz_ore"},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 11,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_astralsorcery_blockcustomore_0_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "astralsorcery:blockcustomore", "properties": {"oretype": "rock_crystal"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 7,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_astralstarmetal_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "astralsorcery:blockcustomore", "properties": {"oretype": "starmetal"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 6,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_aquamarine_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "astralsorcery:blockcustomsandore", "properties": {"oretype": "aquamarine"}},
+				"material": "minecraft:sand",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_end_amethyst_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "biomesoplenty:gem_ore", "properties": {"variant": "amethyst"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 22,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_ruby_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "biomesoplenty:gem_ore", "properties": {"variant": "ruby"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_ruby_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "projectred-exploration:ore", "properties": {"type": "ruby_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_peridot_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "biomesoplenty:gem_ore", "properties": {"variant": "peridot"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_peridot_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "projectred-exploration:ore", "properties": {"type": "peridot_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_topaz_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "biomesoplenty:gem_ore", "properties": {"variant": "topaz"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_tanzanite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "biomesoplenty:gem_ore", "properties": {"variant": "tanzanite"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_malachite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "biomesoplenty:gem_ore", "properties": {"variant": "malachite"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_sapphire_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "biomesoplenty:gem_ore", "properties": {"variant": "sapphire"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_sapphire_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "projectred-exploration:ore", "properties": {"type": "sapphire_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_amber_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "biomesoplenty:gem_ore", "properties": {"variant": "amber"}},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_amber_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thaumcraft:ore_amber"},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_nether_redstone_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:nether_redstone_ore"},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 9,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_redstone_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_vanilla", "properties": {"blocks": "redstone_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 9,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_fe_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:nether_iron_ore"},
+				"material": "minecraft:netherrack",
+				"cluster-size": 8
+			},
+			"cluster-count": 47,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_fe_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_vanilla", "properties": {"blocks": "iron_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 8
+			},
+			"cluster-count": 47,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_au_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:nether_gold_ore"},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124039,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_au_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_vanilla", "properties": {"blocks": "gold_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124039,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_coal_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:nether_coal_ore"},
+				"material": "minecraft:netherrack",
+				"cluster-size": 6
+			},
+			"cluster-count": 22,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_coal_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_vanilla", "properties": {"blocks": "coal_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 6
+			},
+			"cluster-count": 22,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_lapis_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:nether_lapis_ore"},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 10,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_lapis_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_vanilla", "properties": {"blocks": "lapis_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 10,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_emerald_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:nether_emerald_ore"},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_emerald_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_vanilla", "properties": {"blocks": "emerald_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_diamond_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:nether_diamond_ore"},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_diamond_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_vanilla", "properties": {"blocks": "diamond_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_end_redstone_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:end_redstone_ore"},
+				"material": "minecraft:end_stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 11,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_redstone_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_vanilla", "properties": {"blocks": "redstone_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 11,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_coal_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:end_coal_ore"},
+				"material": "minecraft:end_stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 10,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_coal_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_vanilla", "properties": {"blocks": "coal_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 10,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_lapis_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:end_lapis_ore"},
+				"material": "minecraft:end_stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 10,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_lapis_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_vanilla", "properties": {"blocks": "lapis_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 10,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_emerald_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:end_emerald_ore"},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_emerald_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_vanilla", "properties": {"blocks": "emerald_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_diamond_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:end_diamond_ore"},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_diamond_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_vanilla", "properties": {"blocks": "diamond_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_au_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:end_gold_ore"},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124039,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_au_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_vanilla", "properties": {"blocks": "gold_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124039,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_fe_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "cyclicmagic:end_iron_ore"},
+				"material": "minecraft:end_stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 47,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_fe_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_vanilla", "properties": {"blocks": "iron_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 47,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_resonating_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "deepresonance:resonating_ore", "properties": {"oretype": "overworld"}},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 5,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_nether_deepresonance_resonating_ore_1_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "deepresonance:resonating_ore", "properties": {"oretype": "nether"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 11,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_draconium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "draconicevolution:draconium_ore", "properties": {"type": "normal"}},
+				"material": "minecraft:stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 10,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_nether_draconium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "draconicevolution:draconium_ore", "properties": {"type": "nether"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 10,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_end_draconium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "draconicevolution:draconium_ore", "properties": {"type": "end"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 17,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_element_pb_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "extraplanets:ore_lead"},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_pb_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "ic2:resource", "properties": {"type": "lead_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_pb_3": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "immersiveengineering:ore", "properties": {"type": "lead"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_pb_4": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "exoplanets:metalore", "properties": {"metal": "lead"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_pb_5": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal", "properties": {"variant": "lead"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_pb_6": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal_poor", "properties": {"variant": "lead"}},
+				"material": "minecraft:stone",
+				"cluster-size": 17
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_pb_7": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore", "properties": {"type": "lead"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_end_anglesite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "bigreactors:oreanglesite"},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_nether_benitoite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "bigreactors:orebenitoite"},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 7,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_yellorite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "bigreactors:oreyellorite"},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 7,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cu_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "galacticraftcore:basic_block_core", "properties": {"basictype": "ore_copper_gc"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 41,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cu_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "ic2:resource", "properties": {"type": "copper_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 41,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cu_3": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "immersiveengineering:ore", "properties": {"type": "copper"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 41,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cu_4": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "exoplanets:metalore", "properties": {"metal": "copper"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 41,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cu_5": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "mekanism:oreblock", "properties": {"type": "copper"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 41,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cu_6": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "projectred-exploration:ore", "properties": {"type": "copper_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 41,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cu_7": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal", "properties": {"variant": "copper"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 41,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cu_8": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal_poor", "properties": {"variant": "copper"}},
+				"material": "minecraft:stone",
+				"cluster-size": 17
+			},
+			"cluster-count": 1,
+			"chunk-chance": 41,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cu_9": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore", "properties": {"type": "copper"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 41,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cu_10": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "forestry:resources", "properties": {"resource": "copper"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 41,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_sn_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "galacticraftcore:basic_block_core", "properties": {"basictype": "ore_tin_gc"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 971,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_sn_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "ic2:resource", "properties": {"type": "tin_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 971,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_sn_3": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "exoplanets:metalore", "properties": {"metal": "tin"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 971,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_sn_4": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "mekanism:oreblock", "properties": {"type": "tin"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 971,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_sn_5": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "projectred-exploration:ore", "properties": {"type": "tin_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 971,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_sn_6": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal", "properties": {"variant": "tin"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 971,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_sn_7": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal_poor", "properties": {"variant": "tin"}},
+				"material": "minecraft:stone",
+				"cluster-size": 17
+			},
+			"cluster-count": 1,
+			"chunk-chance": 971,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_sn_8": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore", "properties": {"type": "tin"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 971,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_sn_9": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "forestry:resources", "properties": {"resource": "tin"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 971,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_al_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "galacticraftcore:basic_block_core", "properties": {"basictype": "ore_aluminum_gc"}},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 34,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_al_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "immersiveengineering:ore", "properties": {"type": "aluminum"}},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 34,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_al_3": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "exoplanets:metalore", "properties": {"metal": "aluminium"}},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 34,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_al_4": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore", "properties": {"type": "aluminum"}},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 34,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_si_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "galacticraftcore:basic_block_core", "properties": {"basictype": "ore_silicon"}},
+				"material": "minecraft:stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 14,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_co_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "galaxyspace:gsores", "properties": {"type": "cobaltum_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 20,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_co_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_other_1", "properties": {"blocks": "overworld_cobalt_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 20,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ni_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "galaxyspace:gsores", "properties": {"type": "nickel_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 18,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ni_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "immersiveengineering:ore", "properties": {"type": "nickel"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 18,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ni_3": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "exoplanets:metalore", "properties": {"metal": "nickel"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 18,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ni_4": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal", "properties": {"variant": "nickel"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 18,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ni_5": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal_poor", "properties": {"variant": "nickel"}},
+				"material": "minecraft:stone",
+				"cluster-size": 17
+			},
+			"cluster-count": 1,
+			"chunk-chance": 18,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ni_6": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore", "properties": {"type": "nickel"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 18,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_u_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "galaxyspace:gsores", "properties": {"type": "uranium_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 276,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_u_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "ic2:resource", "properties": {"type": "uranium_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 276,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_u_3": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "immersiveengineering:ore", "properties": {"type": "uranium"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 276,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ag_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "immersiveengineering:ore", "properties": {"type": "silver"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 19846,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ag_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "exoplanets:metalore", "properties": {"metal": "silver"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 19846,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ag_3": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "projectred-exploration:ore", "properties": {"type": "silver_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 19846,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ag_4": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal", "properties": {"variant": "silver"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 19846,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ag_5": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal_poor", "properties": {"variant": "silver"}},
+				"material": "minecraft:stone",
+				"cluster-size": 17
+			},
+			"cluster-count": 1,
+			"chunk-chance": 19846,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ag_6": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore", "properties": {"type": "silver"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 19846,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_pt_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "exoplanets:metalore", "properties": {"metal": "platinum"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 99231,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_pt_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore", "properties": {"type": "platinum"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 99231,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ti_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "exoplanets:metalore", "properties": {"metal": "titanium"}},
+				"material": "minecraft:stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 12,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_w_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "exoplanets:metalore", "properties": {"metal": "tungsten"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 198,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_zn_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "exoplanets:metalore", "properties": {"metal": "zinc"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 11,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_zn_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal", "properties": {"variant": "zinc"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 11,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_zn_3": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_metal_poor", "properties": {"variant": "zinc"}},
+				"material": "minecraft:stone",
+				"cluster-size": 17
+			},
+			"cluster-count": 1,
+			"chunk-chance": 11,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_dilithium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "matteroverdrive:dilithium_ore"},
+				"material": "minecraft:stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 17,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_tritanium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "matteroverdrive:tritanium_ore"},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 28,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_os_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "mekanism:oreblock", "properties": {"type": "osmium"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 165385,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_be_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_0", "properties": {"element": "4"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 89,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_b_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_0", "properties": {"element": "5"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 25,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_na_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_0", "properties": {"element": "11"}},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 39,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_p_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_0", "properties": {"element": "15"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_k_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_1", "properties": {"element": "3"}},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 35,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ca_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_1", "properties": {"element": "4"}},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 69,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_v_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_1", "properties": {"element": "7"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cr_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_1", "properties": {"element": "8"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"chunk-chance": 5,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_mn_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_1", "properties": {"element": "9"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_sr_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_2", "properties": {"element": "6"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_zr_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_2", "properties": {"element": "8"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_nb_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_2", "properties": {"element": "9"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 12,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_mo_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_2", "properties": {"element": "10"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 207,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_sb_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_3", "properties": {"element": "3"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 1240,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_cs_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_3", "properties": {"element": "7"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 83,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ba_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_3", "properties": {"element": "8"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ce_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_3", "properties": {"element": "10"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ta_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_4", "properties": {"element": "9"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 124,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_th_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "milifi:element_ore_5", "properties": {"element": "10"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 26,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_prosperity_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "mysticalagriculture:prosperity_ore"},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 34,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_nether_prosperity_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "mysticalagriculture:nether_prosperity_ore"},
+				"material": "minecraft:netherrack",
+				"cluster-size": 6
+			},
+			"cluster-count": 22,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_end_prosperity_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "mysticalagriculture:end_prosperity_ore"},
+				"material": "minecraft:end_stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 40,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_inferium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "mysticalagriculture:inferium_ore"},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 45,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_nether_inferium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "mysticalagriculture:nether_inferium_ore"},
+				"material": "minecraft:netherrack",
+				"cluster-size": 6
+			},
+			"cluster-count": 30,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_end_inferium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "mysticalagriculture:end_inferium_ore"},
+				"material": "minecraft:end_stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 40,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_al_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "aluminum_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 137,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_cu_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "copper_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_ir_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "iridium_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 248077,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_pb_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "lead_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 18,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_mithril_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "mithril_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_ni_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "nickel_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_pt_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "platinum_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 49615,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_ag_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "silver_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 3308,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_sn_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "tin_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 108,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_certusquartz_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "certus_quartz_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_chargedcertusquartz_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "charged_certus_quartz_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_os_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "osmium_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 165385,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_u_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "uranium_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 92,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_yellorite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "yellorite_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_dilithium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "dilithium_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_tritanium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_1", "properties": {"blocks": "tritanium_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_zn_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_2", "properties": {"blocks": "zinc_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_ruby_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_2", "properties": {"blocks": "ruby_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_sapphire_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_2", "properties": {"blocks": "sapphire_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_peridot_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_2", "properties": {"blocks": "peridot_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_electrotine_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_2", "properties": {"blocks": "electrotine_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_ambrosium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_2", "properties": {"blocks": "ambrosium_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 5,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_gravitite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_2", "properties": {"blocks": "gravitite_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_zanite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_2", "properties": {"blocks": "zanite_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_arkenium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_2", "properties": {"blocks": "arkenium_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 5,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_icestone_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_end_modded_2", "properties": {"blocks": "icestone_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_nether_element_al_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "aluminum_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 8
+			},
+			"cluster-count": 137,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_cu_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "copper_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_ir_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "iridium_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 248077,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_pb_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "lead_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 18,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_mithril_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "mithril_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_ni_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "nickel_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_pt_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "platinum_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 49615,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_ag_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "silver_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 3308,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_sn_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "tin_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 108,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_certusquartz_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "certus_quartz_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 5,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_chargedcertusquartz_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "charged_certus_quartz_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"chunk-chance": 5,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_os_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "osmium_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 165385,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_u_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "uranium_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 92,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_yellorite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "yellorite_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 5,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_dilithium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "dilithium_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 5,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_tritanium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_1", "properties": {"blocks": "tritanium_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 5,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_element_zn_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_2", "properties": {"blocks": "zinc_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_ruby_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_2", "properties": {"blocks": "ruby_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_sapphire_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_2", "properties": {"blocks": "sapphire_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_peridot_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_2", "properties": {"blocks": "peridot_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_electrotine_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_2", "properties": {"blocks": "electrotine_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 5,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_ambrosium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_2", "properties": {"blocks": "ambrosium_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_gravitite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_2", "properties": {"blocks": "gravitite_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_zanite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_2", "properties": {"blocks": "zanite_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_arkenium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_2", "properties": {"blocks": "arkenium_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 5,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_icestone_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_nether_modded_2", "properties": {"blocks": "icestone_ore"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_quartz_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_other_1", "properties": {"blocks": "overworld_quartz_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 9,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_quartz_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thaumcraft:ore_quartz"},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 9,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_end_quartz_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_other_1", "properties": {"blocks": "end_quartz_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 7,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_ardite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_other_1", "properties": {"blocks": "overworld_ardite_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_end_ardite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_other_1", "properties": {"blocks": "end_ardite_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_end_element_co_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_other_1", "properties": {"blocks": "end_cobalt_ore"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 10,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_ambrosium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_other_1", "properties": {"blocks": "overworld_ambrosium_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 5,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_gravitite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_other_1", "properties": {"blocks": "overworld_gravitite_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_zanite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_other_1", "properties": {"blocks": "overworld_zanite_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_arkenium_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_other_1", "properties": {"blocks": "overworld_arkenium_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 5,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_icestone_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "netherendingores:ore_other_1", "properties": {"blocks": "overworld_icestone_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 5,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_electrotine_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "projectred-exploration:ore", "properties": {"type": "electrotine_ore"}},
+				"material": "minecraft:stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 21,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_dimensionalshard_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "rftools:dimensional_shard_ore", "properties": {"oretype": "overworld"}},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_nether_dimensionalshard_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "rftools:dimensional_shard_ore", "properties": {"oretype": "nether"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 5
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_end_dimensionalshard_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "rftools:dimensional_shard_ore", "properties": {"oretype": "end"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_element_s_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore", "properties": {"variant": "sulfur"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 3,
+			"chunk-chance": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_saltpeter_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore", "properties": {"variant": "saltpeter"}},
+				"material": "minecraft:sandstone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 6,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_nether_firestone_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "railcraft:ore_magic", "properties": {"variant": "firestone"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 20,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_cinnabar_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thaumcraft:ore_cinnabar"},
+				"material": "minecraft:stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 16,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_element_ir_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore", "properties": {"type": "iridium"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 248077,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_mithril_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore", "properties": {"type": "mithril"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_clathrateoilsand_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore_fluid", "properties": {"type": "crude_oil_sand"}},
+				"material": "minecraft:sand",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_clathrateoilsand_2": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore_fluid", "properties": {"type": "crude_oil_red_sand"}},
+				"material": {"name": "minecraft:sand", "properties": {"variant": "red_sand"}},
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_clathrateoilshale_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore_fluid", "properties": {"type": "crude_oil_gravel"}},
+				"material": "minecraft:gravel",
+				"cluster-size": 4
+			},
+			"cluster-count": 4,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_clathrateredstone_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore_fluid", "properties": {"type": "redstone"}},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 4,
+			"chunk-chance": 3,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_nether_clathrateglowstone_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore_fluid", "properties": {"type": "glowstone"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 2,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_end_clathrateender_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "thermalfoundation:ore_fluid", "properties": {"type": "ender"}},
+				"material": "minecraft:end_stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 29,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_nether_element_co_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "tconstruct:ore", "properties": {"type": "cobalt"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 10,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_nether_ardite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "tconstruct:ore", "properties": {"type": "ardite"}},
+				"material": "minecraft:netherrack",
+				"cluster-size": 6
+			},
+			"cluster-count": 29,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					-1
+				]
+			}
+		},
+		"milifi_erz_woot_stygianironore_0_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "woot:stygianironore"},
+				"material": "minecraft:stone",
+				"cluster-size": 4
+			},
+			"cluster-count": 1,
+			"chunk-chance": 6,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_quartzblack_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "actuallyadditions:block_misc", "properties": {"type": "ore_black_quartz"}},
+				"material": "minecraft:stone",
+				"cluster-size": 8
+			},
+			"cluster-count": 31,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_erz_end_biomesoplenty_biome_block_0_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "biomesoplenty:biome_block"},
+				"material": "minecraft:end_stone",
+				"cluster-size": 6
+			},
+			"cluster-count": 22,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					1
+				]
+			}
+		},
+		"milifi_erz_apatite_1": {
+			"enabled": "true",
+			"distribution": "uniform",
+			"generator": {
+				"block": {"name": "forestry:resources", "properties": {"resource": "apatite"}},
+				"material": "minecraft:stone",
+				"cluster-size": 5
+			},
+			"cluster-count": 5,
+			"min-height": 1,
+			"max-height": 255,
+			"retrogen": "false",
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0,
+					7,
+					-6,
+					-12,
+					111,
+					-11325
+				]
+			}
+		},
+		"milifi_vanilla_coal": {
+		  "distribution": "uniform",
+		  "generator": {
+		    "block": "coal_ore",
+		    "material": "minecraft:stone",
+		    "cluster-size": 17
+		  },
+		  "cluster-count": 20,
+		  "min-height": 0,
+		  "max-height": 256,
+		  "retrogen": "false",
+		  "biome": "all",
+		  "dimension": {
+		    "restriction": "whitelist",
+		    "value": [
+		      0,
+		      7,
+		      -6,
+		      -12,
+		      111,
+		      -11325
+		    ]
+		  }
+		},
+		"milifi_vanilla_redstone": {
+		  "distribution": "uniform",
+		  "generator": {
+		    "block": "redstone_ore",
+		    "material": "minecraft:stone",
+		    "cluster-size": 8
+		  },
+		  "cluster-count": 8,
+		  "min-height": 0,
+		  "max-height": 256,
+		  "retrogen": "false",
+		  "biome": "all",
+		  "dimension": {
+		    "restriction": "whitelist",
+		    "value": [
+		      0,
+		      7,
+		      -6,
+		      -12,
+		      111,
+		      -11325
+		    ]
+		  }
+		},
+		"milifi_vanilla_quartz": {
+		  "distribution": "uniform",
+		  "generator": {
+		    "block": "quartz_ore",
+		    "material": "minecraft:netherrack",
+		    "cluster-size": 14
+		  },
+		  "cluster-count": 16,
+		  "min-height": 0,
+		  "max-height": 256,
+		  "retrogen": "false",
+		  "biome": {
+		    "restriction": "whitelist",
+		    "value": [
+		      {
+		        "type": "dictionary",
+		        "entry": "NETHER"
+		      }
+		    ]
+		  },
+		  "dimension": {
+		    "restriction": "whitelist",
+		    "value": [
+		      -1
+		    ]
+		  }
+		}
+	}
+}
