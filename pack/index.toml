@@ -78,7 +78,7 @@ hash = "0394b79f90f3a3ded768ab6605c22a12b5218c9b6ad351ab7518f0db22900e56"
 
 [[files]]
 file = "config/V10verlap.cfg"
-hash = "22ea0f79d5266e8cc2fd3f771d983e69273c889d862998dec18ee47381f1ade8"
+hash = "5556de4cdde31ce327ebd4821f9cf1abd2e8b08e109e2481834bb153728b3ace"
 
 [[files]]
 file = "config/advanced_solar_panels.cfg"
@@ -3043,3 +3043,7 @@ hash = "d72279fffcbd9103f17deadd5ede50969654f271eb66e063d8d852f4993bfebc"
 [[files]]
 file = "servers.dat"
 hash = "66fdc869c99d2ad68005e62a02ea9e22abade61657fa01817ce724eaf352a62e"
+
+[[files]]
+file = "umwandlung-bericht.txt"
+hash = "ae5445b8c87355d8015f701920d05c394c4de42878c2e08d2db8611a7b308ffc"
