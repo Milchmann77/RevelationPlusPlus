@@ -193,6 +193,10 @@ file = "config/conarm.cfg"
 hash = "f9eac5e107087db63d4827819a7a83dcbb334cdfa1779e9dc964f8638a36a711"
 
 [[files]]
+file = "config/cubicchunks.cfg"
+hash = "f01a3dff4aa4d0c82509908abab8109743ee852eadac8673b5c1ef4b136753bd"
+
+[[files]]
 file = "config/cyclicmagic.cfg"
 hash = "3c93e633bdd74e8a08375a18ee8efcbbdf008ba8cc92e2700f7920a4c0162466"
 
@@ -656,23 +660,31 @@ hash = "0275b1a69f59ba882e758f0cb82e7c6fed3911e830cf47600810d458ec30055f"
 
 [[files]]
 file = "journeymap/config/5.7/journeymap.core.config"
-hash = "351daec5915639dc855169b002b8cbe4ff1f499e79f583f98e566b9c2b9bfb92"
+hash = "15e410f8710888aeffb41d6730a58171c41f845b201ab59921035c85675a50d5"
 
 [[files]]
 file = "journeymap/config/5.7/journeymap.fullmap.config"
-hash = "3e90fe5831c083c4219694b0fd8467805a03e3d066c7dce277172f01858e6b7d"
+hash = "763d35550728480ddeb5856a304b0a46f7dcee9ad76633657d357e4657560378"
 
 [[files]]
 file = "journeymap/config/5.7/journeymap.minimap.config"
-hash = "0e0ef04f9839d536420d138a0e606af443378bcc0c606882eacb4418930f9a2c"
+hash = "aba452e97a46afa8249a4733946304833504a061083efeff3519f33a8b111ecf"
 
 [[files]]
 file = "journeymap/config/5.7/journeymap.minimap2.config"
-hash = "1cb9a4e2e82c883f849ba73047198254e9b2f518f0ca69e514e808fdca8dff55"
+hash = "29fc54acbdf9bead111171ae4fab629038c4db20d8fcb3d2c08e1bd028e2cea5"
+
+[[files]]
+file = "journeymap/config/5.7/journeymap.topo.config"
+hash = "0e17e51e047acfb3af2abc9ad7f5f8493ae210c2959b8112f8eaa1da32e40983"
 
 [[files]]
 file = "journeymap/config/5.7/journeymap.waypoint.config"
-hash = "bba799172d2bb98847b977a4d6bd7484eae0fd657cd8fc25a34495b8b7946e52"
+hash = "2884aea8eeac9531320b48b5865194a67ffa9dcb273781d59cce585159ecb01e"
+
+[[files]]
+file = "journeymap/config/5.7/journeymap.webmap.config"
+hash = "2c56058a3131c173e97f7baa045a6545996c4cf035a7cdd91f66be018a6a416f"
 
 [[files]]
 file = "mods/DWTPack_V2.0.2hotfix.jar"
@@ -1608,7 +1620,7 @@ metafile = true
 
 [[files]]
 file = "mods/milifi-26w49.jar"
-hash = "f5056cfb9dcc1999d7df530fa048c19c73d5ef635a7999b2d1c5ff3f96000a6a"
+hash = "2d6bda121e8fda87ce06be352bd2a17c176643a26bb4ffeb970f5d797a91206c"
 
 [[files]]
 file = "mods/minecraft-transit-railway.pw.toml"
@@ -2405,7 +2417,7 @@ metafile = true
 
 [[files]]
 file = "mods/tsitl-26w49.jar"
-hash = "70e5682b49d98421ef4ad3f565bfff9c5a5a2948f6b8a2dbf2268e284eff9382"
+hash = "1003fcbc8ad3c0ace659ea4eb033e3e72e9bc0524755fa5200f95ffe07b484ac"
 
 [[files]]
 file = "mods/turbos-random-vehicles-pack.pw.toml"
@@ -2778,7 +2790,3 @@ hash = "d72279fffcbd9103f17deadd5ede50969654f271eb66e063d8d852f4993bfebc"
 [[files]]
 file = "servers.dat"
 hash = "66fdc869c99d2ad68005e62a02ea9e22abade61657fa01817ce724eaf352a62e"
-
-[[files]]
-file = "umwandlung-bericht.txt"
-hash = "ae5445b8c87355d8015f701920d05c394c4de42878c2e08d2db8611a7b308ffc"

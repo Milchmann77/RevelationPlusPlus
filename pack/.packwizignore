@@ -1,0 +1,3 @@
+# Dateien im Pack-Ordner, die packwiz nicht in index.toml aufnehmen soll.
+# Gleiche Schreibweise wie .gitignore. Wirkt beim naechsten packwiz refresh.
+umwandlung-bericht.txt
